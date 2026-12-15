@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-12T21:38:58Z",
+  "lastUpdated": "2026-12-15T03:04:23Z",
   "plugins": [
     {
       "id": "flag-status",
@@ -486,6 +486,39 @@
           "releaseDate": "2026-12-12T21:37:23Z",
           "downloadUrl": "https://github.com/aoedk/home-screens-plugin-unifi-entry-sensors/releases/download/v1.1.1/plugin.tar.gz",
           "sha256": "a1001634946d981334b8edd80808a96c7227c53995647b43935f4bdb3615716e",
+          "changelog": "Initial release"
+        }
+      ]
+    },
+    {
+      "id": "airthings-air-quality",
+      "name": "Airthings Air Quality",
+      "description": "Shows radon, CO₂, VOC, temperature, humidity and mold risk from Airthings monitors (Wave Plus, Wave Mini and others), rated good/fair/poor, with a shared 'poor air somewhere' state for conditions. Needs a small helper installed on the Pi over SSH (steps in the plugin's README), so it does not work on Docker installs.",
+      "author": "aoedk",
+      "repo": "aoedk/home-screens-plugin-airthings-air-quality",
+      "license": "MIT",
+      "category": "Personal",
+      "tags": [
+        "airthings",
+        "radon",
+        "co2",
+        "air-quality",
+        "humidity"
+      ],
+      "icon": "Wind",
+      "verified": false,
+      "permissions": [
+        "network",
+        "secrets",
+        "localNetwork"
+      ],
+      "versions": [
+        {
+          "version": "1.0.1",
+          "minAppVersion": "1.15.0",
+          "releaseDate": "2026-12-12T21:34:27Z",
+          "downloadUrl": "https://github.com/aoedk/home-screens-plugin-airthings-air-quality/releases/download/v1.0.1/plugin.tar.gz",
+          "sha256": "6d191696b5370906e3e5a2bc37d653ddb07acde80c9dc77d04e10617e4b99d2d",
           "changelog": "Initial release"
         }
       ]
