@@ -460,12 +460,18 @@
     {
       "id": "unifi-entry-sensors",
       "name": "UniFi Doors & Windows",
-      "description": "Shows whether doors and windows with UniFi Entry Sensors (or UP-Sense) are open, with a shared 'something is open' state for conditions. Reads UniFi Protect's official Integration API through a small relay on the Pi.",
-      "author": "unifi-entry-sensors",
+      "description": "Shows whether doors and windows with UniFi Entry Sensors (or UP-Sense) are open, with a shared 'something is open' state for conditions. Needs a small helper installed on the Pi over SSH (steps in the plugin's README), so it does not work on Docker installs.",
+      "author": "aoedk",
       "repo": "aoedk/home-screens-plugin-unifi-entry-sensors",
       "license": "MIT",
       "category": "Personal",
-      "tags": [],
+      "tags": [
+        "unifi",
+        "protect",
+        "door",
+        "window",
+        "sensor"
+      ],
       "icon": "Bell",
       "verified": false,
       "permissions": [
@@ -479,7 +485,7 @@
           "minAppVersion": "1.15.0",
           "releaseDate": "2026-12-12T21:37:23Z",
           "downloadUrl": "https://github.com/aoedk/home-screens-plugin-unifi-entry-sensors/releases/download/v1.1.1/plugin.tar.gz",
-          "sha256": "931d614fbcf934f6781cfd7bf93d7556484b31c0e571e3ffcbce096823f1e7ca",
+          "sha256": "a1001634946d981334b8edd80808a96c7227c53995647b43935f4bdb3615716e",
           "changelog": "Initial release"
         }
       ]
