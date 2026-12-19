@@ -281,6 +281,14 @@
       ],
       "versions": [
         {
+          "version": "1.4.1",
+          "minAppVersion": "1.8.0",
+          "releaseDate": "2026-12-18T00:00:00Z",
+          "downloadUrl": "https://github.com/home-screens/home-screens-plugin-strava/releases/download/v1.4.1/plugin.tar.gz",
+          "sha256": "513b233d50175397813348c8221438a15962db4ce26f5f9b576b3ad04c3d714d",
+          "changelog": "Keeps working when Strava moves to longer activity and athlete ids in 2027"
+        },
+        {
           "version": "1.4.0",
           "minAppVersion": "1.8.0",
           "releaseDate": "2026-07-28T00:00:00Z",
