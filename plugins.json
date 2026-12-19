@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-19T20:58:16Z",
+  "lastUpdated": "2026-12-19T20:58:27Z",
   "plugins": [
     {
       "id": "flag-status",
@@ -575,6 +575,38 @@
           "releaseDate": "2026-12-19T17:40:45Z",
           "downloadUrl": "https://github.com/aoedk/home-screens-plugin-zaptec-charger/releases/download/v1.0.0/plugin.tar.gz",
           "sha256": "13325326f7a561eee74c4ebf7964c3d627e18110e7597939bd4fbfa378712ef5",
+          "changelog": "Initial release"
+        }
+      ]
+    },
+    {
+      "id": "opentodo-tasks",
+      "name": "OpenTodo Tasks",
+      "description": "Shows tasks from your own self-hosted OpenTodo server: Today (with overdue), Upcoming, the Inbox, all open tasks or a saved list view, filtered by project or label. Publishes shared states such as 'something is overdue' and per-project counts for conditions. Unofficial; reads the OpenTodo HTTP API with a read-only API token.",
+      "author": "aoedk",
+      "repo": "aoedk/home-screens-plugin-opentodo-tasks",
+      "license": "MIT",
+      "category": "Personal",
+      "tags": [
+        "opentodo",
+        "tasks",
+        "todo",
+        "self-hosted"
+      ],
+      "icon": "ListChecks",
+      "verified": false,
+      "permissions": [
+        "network",
+        "secrets",
+        "localNetwork"
+      ],
+      "versions": [
+        {
+          "version": "1.0.2",
+          "minAppVersion": "1.16.0",
+          "releaseDate": "2026-12-19T17:45:00Z",
+          "downloadUrl": "https://github.com/aoedk/home-screens-plugin-opentodo-tasks/releases/download/v1.0.2/plugin.tar.gz",
+          "sha256": "c4a6d05ca1e6eb42cf2157b74f1bdef275490192a017b60e397310c6c2ca3ee7",
           "changelog": "Initial release"
         }
       ]
