@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-15T03:04:23Z",
+  "lastUpdated": "2026-12-19T20:58:16Z",
   "plugins": [
     {
       "id": "flag-status",
@@ -543,6 +543,38 @@
           "releaseDate": "2026-12-12T21:34:27Z",
           "downloadUrl": "https://github.com/aoedk/home-screens-plugin-airthings-air-quality/releases/download/v1.0.1/plugin.tar.gz",
           "sha256": "6d191696b5370906e3e5a2bc37d653ddb07acde80c9dc77d04e10617e4b99d2d",
+          "changelog": "Initial release"
+        }
+      ]
+    },
+    {
+      "id": "zaptec-charger",
+      "name": "Zaptec Charger",
+      "description": "Shows your Zaptec EV charger (Go, Go 2, Pro, Home): whether a car is connected or charging, live power, energy this session, kWh today, this month and this year, and your recent charges, with shared states such as 'charging now' and power in kW for conditions. Needs a small relay (zaptec-relay) on the Pi or in Docker next to the hub, because Zaptec's username/password login can't be done by the Home Screens proxy; steps in the README. Unofficial.",
+      "author": "aoedk",
+      "repo": "aoedk/home-screens-plugin-zaptec-charger",
+      "license": "MIT",
+      "category": "Personal",
+      "tags": [
+        "zaptec",
+        "ev-charger",
+        "charging",
+        "energy"
+      ],
+      "icon": "Zap",
+      "verified": false,
+      "permissions": [
+        "network",
+        "secrets",
+        "localNetwork"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "minAppVersion": "1.16.0",
+          "releaseDate": "2026-12-19T17:40:45Z",
+          "downloadUrl": "https://github.com/aoedk/home-screens-plugin-zaptec-charger/releases/download/v1.0.0/plugin.tar.gz",
+          "sha256": "13325326f7a561eee74c4ebf7964c3d627e18110e7597939bd4fbfa378712ef5",
           "changelog": "Initial release"
         }
       ]
