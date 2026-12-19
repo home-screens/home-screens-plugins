@@ -493,7 +493,7 @@
     {
       "id": "airthings-air-quality",
       "name": "Airthings Air Quality",
-      "description": "Shows radon, CO₂, VOC, temperature, humidity and mold risk from Airthings monitors (Wave Plus, Wave Mini and others), rated good/fair/poor, with a shared 'poor air somewhere' state for conditions. Needs a small helper installed on the Pi over SSH (steps in the plugin's README), so it does not work on Docker installs.",
+      "description": "Shows radon, CO₂, VOC, temperature, humidity and mold risk from Airthings monitors (Wave Plus, Wave Mini and others), rated good/fair/poor, with a shared 'poor air somewhere' state for conditions.",
       "author": "aoedk",
       "repo": "aoedk/home-screens-plugin-airthings-air-quality",
       "license": "MIT",
@@ -510,9 +510,17 @@
       "permissions": [
         "network",
         "secrets",
-        "localNetwork"
+        "oauth"
       ],
       "versions": [
+        {
+          "version": "1.1.0",
+          "minAppVersion": "1.15.0",
+          "releaseDate": "2026-12-18T22:46:50Z",
+          "downloadUrl": "https://github.com/aoedk/home-screens-plugin-airthings-air-quality/releases/download/v1.1.0/plugin.tar.gz",
+          "sha256": "42d7a278e2c80b86984206ef5f91e361b017f3878db4b434ee2adf99ea7682db",
+          "changelog": "Signs in to Airthings through Home Screens, so the helper on the Pi is no longer needed and it works on Docker installs. After updating, press Connect once in the plugin's settings."
+        },
         {
           "version": "1.0.1",
           "minAppVersion": "1.15.0",
