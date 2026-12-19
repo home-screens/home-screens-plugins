@@ -548,6 +548,38 @@
       ]
     },
     {
+      "id": "zaptec-charger",
+      "name": "Zaptec Charger",
+      "description": "Shows your Zaptec EV charger (Go, Go 2, Pro, Home): whether a car is connected or charging, live power, energy this session, kWh today, this month and this year, and your recent charges, with shared states such as 'charging now' and power in kW for conditions. Needs a small relay (zaptec-relay) on the Pi or in Docker next to the hub, because Zaptec's username/password login can't be done by the Home Screens proxy; steps in the README. Unofficial.",
+      "author": "aoedk",
+      "repo": "aoedk/home-screens-plugin-zaptec-charger",
+      "license": "MIT",
+      "category": "Personal",
+      "tags": [
+        "zaptec",
+        "ev-charger",
+        "charging",
+        "energy"
+      ],
+      "icon": "Zap",
+      "verified": false,
+      "permissions": [
+        "network",
+        "secrets",
+        "localNetwork"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "minAppVersion": "1.16.0",
+          "releaseDate": "2026-12-19T17:40:45Z",
+          "downloadUrl": "https://github.com/aoedk/home-screens-plugin-zaptec-charger/releases/download/v1.0.0/plugin.tar.gz",
+          "sha256": "13325326f7a561eee74c4ebf7964c3d627e18110e7597939bd4fbfa378712ef5",
+          "changelog": "Initial release"
+        }
+      ]
+    },
+    {
       "id": "opentodo-tasks",
       "name": "OpenTodo Tasks",
       "description": "Shows tasks from your own self-hosted OpenTodo server: Today (with overdue), Upcoming, the Inbox, all open tasks or a saved list view, filtered by project or label. Publishes shared states such as 'something is overdue' and per-project counts for conditions. Unofficial; reads the OpenTodo HTTP API with a read-only API token.",
