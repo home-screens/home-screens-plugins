@@ -244,20 +244,43 @@
     },
     "OAuth2Auth": {
       "type": "object",
-      "description": "Declarative OAuth2 configuration covering the three standard grant flows",
+      "description": "Declarative OAuth2 configuration: the three standard grant flows, plus 'password' for a username and password sign-in from the plugin's saved keys",
       "required": ["type", "flow", "tokenUrl", "scopes", "tokenPlacement", "tokenTargetDomains", "secrets"],
       "additionalProperties": false,
+      "if": {
+        "properties": { "flow": { "const": "password" } },
+        "required": ["flow"]
+      },
+      "then": {
+        "properties": {
+          "secrets": { "required": ["username", "password"] }
+        }
+      },
+      "else": {
+        "properties": {
+          "scopes": { "minItems": 1 },
+          "secrets": {
+            "required": ["clientId"],
+            "properties": { "username": false, "password": false }
+          },
+          "tokenRequestFormat": false,
+          "passwordFields": false
+        }
+      },
       "properties": {
         "type": { "const": "oauth2" },
         "flow": {
           "type": "string",
-          "enum": ["authorization_code", "device_code", "client_credentials"]
+          "enum": ["authorization_code", "device_code", "client_credentials", "password"]
         },
         "authorizationUrl": {
           "type": "string",
           "description": "Required for authorization_code and device_code flows"
         },
-        "tokenUrl": { "type": "string" },
+        "tokenUrl": {
+          "type": "string",
+          "description": "Token endpoint. For the password flow, the address the username and password are posted to"
+        },
         "revokeUrl": { "type": "string" },
         "revokeTokenType": {
           "type": "string",
@@ -266,6 +289,7 @@
         },
         "scopes": {
           "type": "array",
+          "description": "At least one, except for the password flow, which may leave it empty",
           "items": { "type": "string" }
         },
         "scopeSeparator": {
@@ -289,6 +313,30 @@
           "type": "string",
           "description": "Required when tokenPlacement is 'query'"
         },
+        "tokenHeaderName": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9-]{1,64}$",
+          "description": "Header placement only: the header the token rides in. Defaults to 'Authorization'"
+        },
+        "tokenPrefix": {
+          "type": "string",
+          "maxLength": 32,
+          "description": "Header placement only: the word before the token. Defaults to 'Bearer'; '' sends the token alone"
+        },
+        "tokenRequestFormat": {
+          "type": "string",
+          "enum": ["form", "json"],
+          "description": "Password flow only. 'form' (default) is the OAuth2 password grant; 'json' posts a JSON login holding the username, the password, extraTokenParams and the client id when one is named"
+        },
+        "passwordFields": {
+          "type": "object",
+          "description": "Password flow only: the request's field names. Default 'username' and 'password'",
+          "additionalProperties": false,
+          "properties": {
+            "username": { "type": "string", "pattern": "^[A-Za-z0-9_.-]{1,64}$" },
+            "password": { "type": "string", "pattern": "^[A-Za-z0-9_.-]{1,64}$" }
+          }
+        },
         "tokenTargetDomains": {
           "type": "array",
           "description": "Non-empty subset of allowedDomains that receive the token",
@@ -301,6 +349,7 @@
         },
         "extraTokenParams": {
           "type": "object",
+          "description": "Sent on token refreshes too",
           "additionalProperties": { "type": "string" }
         },
         "tokenResponseTransform": {
@@ -316,16 +365,23 @@
         },
         "secrets": {
           "type": "object",
-          "required": ["clientId"],
           "additionalProperties": false,
           "properties": {
             "clientId": {
               "type": "string",
-              "description": "Key name in plugin secrets[]"
+              "description": "Key name in plugin secrets[]. Required for every flow but password"
             },
             "clientSecret": {
               "type": "string",
               "description": "Optional for public PKCE clients"
+            },
+            "username": {
+              "type": "string",
+              "description": "Password flow: key name in plugin secrets[] holding the username"
+            },
+            "password": {
+              "type": "string",
+              "description": "Password flow: key name in plugin secrets[] holding the password"
             }
           }
         }
