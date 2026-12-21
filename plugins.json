@@ -117,6 +117,14 @@
       ],
       "versions": [
         {
+          "version": "1.10.1",
+          "minAppVersion": "1.8.0",
+          "releaseDate": "2026-12-21T00:00:00Z",
+          "downloadUrl": "https://github.com/home-screens/home-screens-plugin-home-assistant/releases/download/v1.10.1/plugin.tar.gz",
+          "sha256": "4043bb5e6ae0d1645fe53d74b0767c49612df35af637d6e06044a6c25fa11a69",
+          "changelog": "Trackers such as a car or phone show a location pin, more kinds of devices get their own icon, nothing shows a question mark any more, and carbon monoxide sensors turn red when triggered."
+        },
+        {
           "version": "1.10.0",
           "minAppVersion": "1.8.0",
           "releaseDate": "2026-10-19T00:00:00Z",
