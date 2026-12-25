@@ -117,6 +117,14 @@
       ],
       "versions": [
         {
+          "version": "1.12.1",
+          "minAppVersion": "1.8.0",
+          "releaseDate": "2026-12-24T00:00:00Z",
+          "downloadUrl": "https://github.com/home-screens/home-screens-plugin-home-assistant/releases/download/v1.12.1/plugin.tar.gz",
+          "sha256": "b57d77bf11edaa97077c6296ee5affbe8369030fc41f7e6b3400c38b3d5e0ad4",
+          "changelog": "Asks for your access token when it is missing, instead of saying Home Assistant can't be reached."
+        },
+        {
           "version": "1.12.0",
           "minAppVersion": "1.8.0",
           "releaseDate": "2026-12-22T00:00:00Z",
