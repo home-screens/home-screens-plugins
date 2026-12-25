@@ -117,6 +117,14 @@
       ],
       "versions": [
         {
+          "version": "1.12.2",
+          "minAppVersion": "1.8.0",
+          "releaseDate": "2026-12-24T00:00:00Z",
+          "downloadUrl": "https://github.com/home-screens/home-screens-plugin-home-assistant/releases/download/v1.12.2/plugin.tar.gz",
+          "sha256": "95d4b12a923bc5303c99eb8d16f4b95e1e367328a9d61f8925a36f51c8b6b3b7",
+          "changelog": "Cameras play as a live stream again instead of a still picture that changed every few seconds, and a camera that sends no picture now says so."
+        },
+        {
           "version": "1.12.1",
           "minAppVersion": "1.8.0",
           "releaseDate": "2026-12-24T00:00:00Z",
